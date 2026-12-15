@@ -49,3 +49,7 @@ HAVING COUNT(*) > 1;
 
 -- ORDER BY
 SELECT * FROM employee ORDER BY salary DESC;
+SELECT department, AVG(salary) AS avg_salary
+FROM employee
+GROUP BY department
+HAVING AVG(salary) > 40000;
